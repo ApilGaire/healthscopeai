@@ -1,0 +1,6 @@
+import{c as s,j as e}from"./index-DvgenskF.js";import{C as r}from"./Card-BirOIV2O.js";/**
+ * @license lucide-react v0.511.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const t=[["path",{d:"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z",key:"oel41y"}],["path",{d:"M12 8v4",key:"1got3b"}],["path",{d:"M12 16h.01",key:"1drbdi"}]],i=s("shield-alert",t);function n({compact:a=!1}){return e.jsx(r,{className:a?"rounded-2xl border-amber-100 bg-amber-50/80 p-4 shadow-none":"border-amber-100 bg-amber-50/80",children:e.jsxs("div",{className:"flex gap-3",children:[e.jsx("div",{className:"mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-2xl bg-white text-amber-600",children:e.jsx(i,{className:"h-4 w-4"})}),e.jsxs("div",{children:[e.jsx("p",{className:"text-sm font-semibold text-amber-800",children:"Medical disclaimer"}),e.jsx("p",{className:"mt-1 text-sm text-amber-700",children:"HealthScope AI is for informational support only and is not a replacement for professional medical advice, diagnosis, or treatment."})]})]})})}export{n as D};

@@ -1,0 +1,1 @@
+import{j as a,h as e}from"./index-DvgenskF.js";function d({className:r,children:s,...o}){return a.jsx("div",{className:e("rounded-[28px] border border-slate-200/80 bg-white/90 p-5 shadow-soft backdrop-blur-sm",r),...o,children:s})}export{d as C};
